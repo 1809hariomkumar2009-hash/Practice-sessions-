@@ -14,6 +14,16 @@ console.log(9 | 8); // 9
 
 console.log(5 ^ 6); // 1
 
+const score = 82;
+
+if (score >= 90) {
+  console.log("A");
+} else if (score >= 70) {
+  console.log("Passing");
+} else {
+  console.log("Try again");
+}
+
 
 
 
