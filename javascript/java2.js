@@ -228,3 +228,99 @@ if (salary <= 50000) {
 } else {
   console.log("Tax rate: 20%");
 }
+
+// Electricity Bill Calculator  
+let unitsConsumed = 250;
+let billAmount;
+if (unitsConsumed <= 100) {
+  billAmount = unitsConsumed * 5;
+} else if (unitsConsumed <= 200) {
+  billAmount = 500 + (unitsConsumed - 100) * 6;
+} else {
+  billAmount = 500 + (unitsConsumed - 200) * 7;
+}
+console.log("Electricity bill amount: " + billAmount);
+
+
+// Student Division by Marks 
+let marks = 48;
+if (marks >= 60) {
+  console.log("First Division");
+} else if (marks >= 45) {
+  console.log("Second Division");
+} else if (marks >= 33) {
+  console.log("Third Division");
+} else {
+  console.log("Fail");
+}
+
+// Temperature Check 
+let temperature = 30;
+if (temperature < 20) {
+  console.log("Cold");
+} else if (temperature < 35) {
+  console.log("Warm");
+} else {
+  console.log("Hot");
+}
+
+// Digit Count
+
+let numberToCheck = 145;
+if (numberToCheck >= 0 && numberToCheck <= 9) {
+  console.log("1 digit");
+} else if (numberToCheck >= 10 && numberToCheck <= 99) {
+  console.log("2 digits");
+} else if (numberToCheck >= 100 && numberToCheck <= 999) {
+  console.log("3 digits");
+} else if (numberToCheck >= 1000 && numberToCheck <= 9999) {
+  console.log("4 digits");
+} else {
+  console.log("5 or more digits");
+}
+
+
+// 5. Ternary Operator //
+
+// Even or Odd 
+let numberToCheck2 = 7;
+let result = (numberToCheck2 % 2 === 0) ? "Even" : "Odd";
+console.log(numberToCheck2 + " is " + result);
+
+// Adult or Minor
+let ageToCheck = 20;
+let personType = (ageToCheck >= 18) ? "Adult" : "Minor";
+console.log("You are a " + personType);
+
+// Greater Number
+let num1ToCompare = 10, num2ToCompare = 20;
+let greaterNumber = (num1ToCompare > num2ToCompare) ? num1ToCompare : num2ToCompare;
+console.log("The greater number is: " + greaterNumber);
+
+// Pass or Fail
+let marksToCheck = 45;
+let passOrFail = (marksToCheck >= 50) ? "Pass" : "Fail";
+console.log("You have " + passOrFail);
+
+// Maximum of Three Numbers 
+let numh1 = 10, numh2 = 20, numh3 = 30;
+let maxNumber = (numh1 >= numh2 && numh1 >= numh3) ? numh1 : (numh2 >= numh1 && numh2 >= numh3) ? numh2 : numh3;
+console.log("The maximum number is: " + maxNumber);
+
+
+// Nested Ternary Operator
+
+// age group
+let ageGroup12 = 65;
+let ageCategoryxy = (ageGroup12 <= 12) ? "Child" : (ageGroup12 <= 18) ? "Teenager" : (ageGroup12 >= 60) ? "Senior Citizen" : "Adult";
+console.log("You are a " + ageCategoryxy);
+
+// Absolute Value
+let numberToCheck3 = -15;
+let absoluteValue = (numberToCheck3 < 0) ? -numberToCheck3 : numberToCheck3;
+console.log("The absolute value is: " + absoluteValue);
+
+// Divisible by 2
+let numberToCheck4 = 10;
+let divisibleBy2 = (numberToCheck4 % 2 === 0) ? "Divisible by 2" : "Not divisible by 2";
+console.log(numberToCheck4 + " is " + divisibleBy2);
